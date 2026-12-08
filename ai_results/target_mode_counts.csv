@@ -1,0 +1,10 @@
+Split,Mode,Windows
+train,Charge,1216
+train,Discharge,432
+train,Rest,278
+val,Charge,503
+val,Rest,130
+val,Discharge,126
+test,Charge,3102
+test,Discharge,1075
+test,Rest,381

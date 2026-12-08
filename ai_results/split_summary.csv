@@ -1,0 +1,4 @@
+Split,Rows,Windows,Stride
+train,4126,1926,2
+val,1035,759,1
+test,4627,4558,1
